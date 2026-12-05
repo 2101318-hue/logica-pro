@@ -1,0 +1,42 @@
+let nombre = prompt(
+  "¿como te llamas? "
+  );
+
+console.log("Hola " + nombre );
+
+let años = prompt(
+  "¿cuantos años tienes? "
+  );
+
+console.log("tienes " + años);
+
+let direccion = prompt(
+  "¿donde vives? "
+  );
+
+console.log("vives en " + direccion );
+
+let colegio = prompt(
+  "¿donde estudias? "
+  );
+
+console.log("estudias en el " + colegio );
+
+let añosViejos = años;
+años = prompt("¿cuantos años tienes? ");
+console.log( "tu edad era " + añosViejos + " y ahora " + años)
+
+const nacer = prompt(
+  "¿cuando nasiste? "
+  );
+
+console.log("naciste en " + nacer );
+
+let nomb = prompt("nombre? ");
+console.log("hola ")
+
+console.log(typeof nombre);
+
+console.log(typeof nombre);
+
+  console.log(typeof nombre);
